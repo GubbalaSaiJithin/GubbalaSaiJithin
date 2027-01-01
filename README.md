@@ -1,19 +1,38 @@
 # Sai Jithin Gubbala
 
-I’m a master’s student in Big Data and Artificial Intelligence at SRH University in Berlin. I’m looking for an AI or machine learning engineering internship in Germany.
+I’m studying for an M.Sc. in Big Data and Artificial Intelligence at SRH University in Berlin. I’m looking for an **AI or machine learning engineering internship** and can relocate anywhere in Germany.
 
-I’m interested in how search systems choose evidence and how people decide whether to trust a prediction. My [portfolio](https://gubbalasaijithin.github.io/) includes interactive experiments you can run in a browser.
+[Portfolio](https://gubbalasaijithin.github.io/) · [LinkedIn](https://www.linkedin.com/in/sai-jithin-gubbala-51b5631aa/) · [CV (PDF)](https://gubbalasaijithin.github.io/Sai-Jithin-Gubbala-CV.pdf)
+
+I build search systems, document assistants and forecasting models. I’m especially interested in the mistakes that an average score can hide. In my [search playground](https://gubbalasaijithin.github.io/#lab), switch between BM25 and Hybrid on query 303. Combining rankings put a relevant paper in the top three for 220 searches instead of 210. For query 303, the right paper dropped from second to seventeenth place.
 
 ## Selected projects
 
-| Project | Question and result |
-| --- | --- |
-| [Hybrid Search Benchmark](https://github.com/GubbalaSaiJithin/retrieval-benchmark) | Does adding embeddings to keyword search help? On 300 SciFact queries, hybrid Recall@100 was 95.43% versus 88.59% for BM25. [Inspect the 33 cases where ranking quality fell](https://gubbalasaijithin.github.io/search-report.html). |
-| [Grid Monitor](https://github.com/GubbalaSaiJithin/grid-monitor) | How many alerts would an analyst see? The 2025 German electricity replay grouped 104 flagged hours into 65 periods for review. [Explore the dashboard](https://gubbalasaijithin.github.io/grid-report.html). |
-| [Support Ticket Triage](https://github.com/GubbalaSaiJithin/support-ticket-triage) | When should a person check the route? A calibrated model classified 77 banking intents with 88.25% test accuracy. [Adjust the review threshold](https://gubbalasaijithin.github.io/#triage). |
-| [Document Evidence Assistant](https://github.com/GubbalaSaiJithin/document-evidence-assistant) | Which passages support an answer? Search text and PDFs with source references, or try local FLAN-T5 generation from the command line. |
-| [Hourly Demand Forecasting](https://github.com/GubbalaSaiJithin/hourly-demand-forecasting) | Can a model beat last week’s rental count? Mean absolute error was 29.14 rentals per hour versus 66.43 for the weekly baseline. |
+### [Hybrid Search Benchmark](https://github.com/GubbalaSaiJithin/retrieval-benchmark)
 
-Most of my projects use Python, scikit-learn and SQL. For language tasks, I work with Hugging Face Transformers and local PyTorch inference.
+I compared keyword search, MiniLM embeddings and a combination of the two on 300 SciFact queries. Hybrid search reached **95.43% Recall@100** versus 88.59% for BM25. [Inspect the 33 queries where ranking quality fell](https://gubbalasaijithin.github.io/search-report.html).
 
-[Portfolio](https://gubbalasaijithin.github.io/) · [LinkedIn](https://www.linkedin.com/in/sai-jithin-gubbala-51b5631aa/) · [CV](https://gubbalasaijithin.github.io/Sai-Jithin-Gubbala-CV.pdf)
+### [Support Ticket Triage](https://github.com/GubbalaSaiJithin/support-ticket-triage)
+
+A calibrated classifier reached **88.25% accuracy** across 3,080 banking requests. It suggested routes for 2,411 and flagged 669 for human review. [Adjust the confidence threshold](https://gubbalasaijithin.github.io/#triage).
+
+### [German Grid Monitor](https://github.com/GubbalaSaiJithin/grid-monitor)
+
+I replayed 8,760 hours of German electricity demand in 2025 and grouped 104 flagged hours into **65 periods for review**. [Explore the dashboard](https://gubbalasaijithin.github.io/grid-report.html).
+
+### [Document Evidence Assistant](https://github.com/GubbalaSaiJithin/document-evidence-assistant)
+
+The assistant searches text and PDFs and checks the evidence before generating an answer with a local FLAN-T5 model. [See four recorded examples](https://gubbalasaijithin.github.io/#evidence), including two questions it declines to answer.
+
+### [Bike Demand Forecasting](https://github.com/GubbalaSaiJithin/hourly-demand-forecasting)
+
+For one-hour-ahead bike rental forecasts, gradient boosting reduced mean absolute error from 66.43 to **29.14 rentals per hour** compared with using the same hour a week earlier. [Compare seven days of predictions](https://gubbalasaijithin.github.io/#forecast).
+
+## Tools I use
+
+Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face Transformers, Flask and SQLite.
+
+## Earlier work
+
+- [Movie Review Sentiment Analyzer](https://github.com/GubbalaSaiJithin/Movie-Review-Sentiment-Analyzer) uses a saved LSTM to label reviews as positive, neutral or negative in Streamlit. The original training data are unavailable.
+- [Symptom Classification Demo](https://github.com/GubbalaSaiJithin/Disease-Prediction-App) explores duplicate removal and feature encoding on a small teaching dataset. It has no clinical validation.
