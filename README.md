@@ -1,6 +1,6 @@
-<img align="right" width="104" height="104" src="portrait.webp" alt="Sai Jithin Gubbala">
-
 # Sai Jithin Gubbala
+
+<img align="right" width="104" height="104" src="portrait.webp" alt="Sai Jithin Gubbala">
 
 I’m studying for an M.Sc. in Big Data and Artificial Intelligence at SRH University in Berlin. I’m looking for an **AI or machine learning engineering internship** and can relocate anywhere in Germany.
 
